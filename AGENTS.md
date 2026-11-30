@@ -45,3 +45,15 @@ php artisan boost:install
 
 Boost replaces these bootstrap instructions with guidelines tailored to the application. After installation, read `AGENTS.md` again and continue with the user's original request using the generated guidelines.
 </laravel-boost-guidelines>
+
+this project is based on bootstrap vue3 with blade and javascript.(NO typescript).
+We use the spatie permission module to attach roles and permissions to users. These roles and permissions are defined in the constants config file.
+We use sanctum for api authentication.
+
+the khessels/response-format module to format the response data when we use the api.
+see the response-format.md file in the docs directory for more information
+
+We use a homegrown headless cms which is defined in the khessels/cms module and we use 
+The cms uses what we call translation tags which get translated by the server per manual request.
+see the cms-content.md file in the docs directory for more information
+

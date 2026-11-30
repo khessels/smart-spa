@@ -17,9 +17,26 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        $seeds = [];
+        switch(\App::Environment()) {
+
+            /**
+             * Local/testing seeds
+             */
+            case 'local':
+            case 'staging':
+            case 'production':
+            case 'testing':
+                $seeds = [
+                    RolePermissionsSeeder::class,
+                    TagsSeeder::class,
+                    UsersSeeder::class,                    
+                ];
+                break;
+        }
+        /**
+         * Run seeders
+         */
+        array_map(fn($s) => $this->call($s), $seeds);
     }
 }

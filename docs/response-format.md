@@ -60,7 +60,7 @@ In the current `routes/api.php`:
 
   The middleware comment on that route can be replaced with this chain. Omit `,passthrough` if the response should not echo request details.
 - The `DELETE /tag/{id}`, `PATCH /tag`, and `POST /tag` routes already use `response-format:default,passthrough`. They do not need another middleware declaration.
-- The `/login`, `/user`, and `/logout` routes do not currently use the formatter. Add it to each route (or to a group containing only the routes you want formatted) if clients of those endpoints need the envelope.
+- The API authentication routes (`POST /login`, `GET /user`, and `POST /logout`) use `response-format:default`. The login endpoint does not enable passthrough because login requests contain credentials.
 
 The route strings above omit `/api`, since Laravel applies that prefix to this file automatically. Middleware groups can be nested with the existing authentication and role groups; keep the formatter scoped to the endpoints whose response contract you intend to change.
 

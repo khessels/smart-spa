@@ -57,3 +57,4 @@ We use a homegrown headless cms which is defined in the khessels/cms module and 
 The cms uses what we call translation tags which get translated by the server per manual request.
 see the cms-content.md file in the docs directory for more information
 
+All html or text content needs to go through this mechanism, meaning we do not have any hardcoded text in the sources

@@ -17,5 +17,5 @@ Route::group(['middleware' => ['web', 'language']], function () {
         ->middleware('auth')
         ->name('logout');
 
-    Route::get('/{page}', [RedirectController::class, 'page'])->name('page.redirect');
+    //Route::get('/{page}', [RedirectController::class, 'page'])->name('page.redirect');
 });

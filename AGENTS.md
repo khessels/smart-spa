@@ -58,3 +58,18 @@ The cms uses what we call translation tags which get translated by the server pe
 see the cms-content.md file in the docs directory for more information
 
 All html or text content needs to go through this mechanism, meaning we do not have any hardcoded text in the sources
+
+This site audience target is swimming pool \ jacuzzi \Sauna owners as well as spa opperators that opperate multiple machines at once on a commercial base.
+
+We also have maintenance\ installation and equipment vendor companies. 
+
+We will provide a dashboard for each of the roles.
+
+The site is called smart-spa.
+the goal is to provide an easy to use interface to each of the roles to opperate and maintain their equipment.
+
+Smart-Spa opperates equipment, signals maintenance, detects probable failures sets up machine operating schedules or detects possible future failing equipment based on sensor data we aquire from our products. We also want to opperate equipment from other brands like pentair. for this end we use brand translation boards that translate commands from smart-spa to commands from for example pentair equipment and software.
+
+We rely in a subscription model for our equipment, so we need invoicing, accounting and management for that
+
+
